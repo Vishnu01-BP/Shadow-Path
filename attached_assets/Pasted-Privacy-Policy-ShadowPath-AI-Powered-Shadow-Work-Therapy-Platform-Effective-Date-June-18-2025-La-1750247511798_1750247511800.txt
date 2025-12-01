@@ -1,0 +1,1179 @@
+Privacy Policy
+ShadowPath - AI-Powered Shadow Work Therapy Platform
+Effective Date: June 18, 2025
+Last Updated: June 18, 2025
+Table of Contents
+Introduction
+Information We Collect
+How We Use Your Information
+Information Sharing and Disclosure
+Data Security and Protection
+Your Rights and Choices
+Data Retention and Deletion
+International Data Transfers
+Children's Privacy
+State-Specific Privacy Rights
+Changes to This Privacy Policy
+Contact Us
+1. Introduction
+ShadowPath ("we," "our," or "us") is committed to protecting your privacy and
+maintaining the confidentiality of your personal information. This Privacy Policy
+explains how we collect, use, disclose, and safeguard your information when you use our
+AI-powered shadow work therapy platform and related services (collectively, the
+"Services").
+We understand that mental health and personal development information is highly
+sensitive and deeply personal. As a platform dedicated to psychological integration and
+therapeutic support, we are committed to maintaining the highest standards of privacy
+protection and data security. This commitment extends beyond mere legal compliance
+to encompass ethical responsibility for safeguarding the intimate details of your
+personal growth journey.
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12. 
+This Privacy Policy has been designed to comply with applicable privacy laws and
+regulations, including but not limited to the General Data Protection Regulation (GDPR),
+the California Consumer Privacy Act (CCPA), and other state privacy laws that took effect
+in 2025, including the Iowa Consumer Data Protection Act (ICDPA), Delaware Personal
+Data Privacy Act (DPDPA), Nebraska Data Privacy Act (NDPA), New Hampshire Privacy Act
+(NHPA), New Jersey Data Privacy Law (NJDPL), Tennessee Information Protection Act
+(TIPA), Minnesota Consumer Data Privacy Act (MCDPA), and Maryland Online Data
+Privacy Act (MODPA). Additionally, this policy addresses requirements for Google OAuth
+integration and verification processes.
+Our Privacy Principles
+Our approach to privacy is guided by several fundamental principles that reflect our
+commitment to your personal autonomy and data protection:
+Transparency: We believe you have the right to understand exactly what information we
+collect, how we use it, and with whom we share it. This policy provides comprehensive
+details about our data practices in clear, accessible language.
+Minimization: We collect only the information necessary to provide and improve our
+Services. We do not gather extraneous data that does not directly support your
+therapeutic journey or platform functionality.
+Purpose Limitation: We use your information solely for the purposes disclosed in this
+policy. We do not repurpose your data for unrelated activities without your explicit
+consent.
+Security: We implement robust technical and organizational measures to protect your
+information from unauthorized access, disclosure, alteration, or destruction.
+User Control: You maintain significant control over your personal information, including
+the ability to access, correct, delete, and export your data.
+Scope of This Policy
+This Privacy Policy applies to all information collected through our website
+(shadowpath.life), mobile applications, and any other digital platforms or services we
+operate. It covers information collected directly from you, information we receive from
+third parties (such as authentication providers), and information we generate about your
+use of our Services.
+This policy does not apply to third-party websites, applications, or services that may be
+linked to or integrated with our platform. We encourage you to review the privacy
+policies of any third-party services you choose to use in connection with our platform.
+Important Notice for Mental Health Data
+Given the sensitive nature of mental health information, we want to emphasize that
+while our Services are designed to support your personal development and
+psychological well-being, they are not intended to replace professional mental health
+treatment. We are not a covered entity under the Health Insurance Portability and
+Accountability Act (HIPAA), as we do not provide direct medical services or maintain
+medical records in the traditional sense. However, we recognize that the information you
+share with us may be deeply personal and potentially sensitive, and we treat it with the
+same level of care and protection that would be expected for health-related information.
+If you are experiencing a mental health crisis or emergency, please contact emergency
+services (911 in the US) or a mental health crisis hotline immediately. Our platform
+includes resources for crisis support, including the 988 Suicide & Crisis Lifeline and
+emergency contact information.
+2. Information We Collect
+We collect several types of information to provide, maintain, and improve our Services.
+This section provides a comprehensive overview of all data collection practices, with
+particular attention to Google user data as required for OAuth verification compliance.
+2.1 Google User Data Collection
+What Google User Data We Collect: When you choose to sign in with Google through
+our authentication system, we collect your basic profile information including your
+name, email address, and profile picture. We request access only to the minimum
+Google user data necessary for account creation and authentication purposes.
+Specifically, the Google user data we collect includes:
+Name: Your full name as provided in your Google profile, which we use to
+personalize your experience and display your identity within the platform
+Email Address: Your primary email address associated with your Google account,
+which serves as your unique identifier and primary communication channel
+Profile Picture: Your Google profile image, which we display in your ShadowPath
+profile to enhance the personalized experience
+•
+•
+• 
+We do not request access to any other Google services or data beyond this basic
+authentication information. We do not access your Gmail, Google Drive, Google
+Calendar, Google Photos, or any other Google services. Our integration is limited strictly
+to the authentication data necessary for secure account creation and login functionality.
+Scope Limitations: Our Google OAuth integration requests only the most basic profile
+scope (openid, email, profile). We do not request any sensitive or restricted scopes that
+would provide access to additional Google services or personal data.
+2.2 Personal Information You Provide
+Beyond Google authentication data, we collect personal information that you voluntarily
+provide when using our Services:
+Account Information: When creating an account directly (not through Google), you
+provide your name, email address, and password. You may also choose to provide
+additional profile information such as your preferred name, time zone, and
+communication preferences.
+Profile Information: You may choose to provide additional information to personalize
+your experience, including your therapeutic goals, areas of focus for shadow work,
+preferred session times, and other preferences that help us tailor our Services to your
+needs.
+Authentication Data: We work with Clerk Auth services to manage user authentication
+and account security. This includes encrypted password data (for direct accounts),
+session tokens, and security-related information necessary to protect your account.
+2.3 Mental Health and Wellness Data
+As a platform focused on psychological integration and personal development, we
+collect various types of sensitive information related to your mental health and wellness
+journey:
+Journal Entries and Reflections: The core of our platform involves your personal
+writing and reflection. This includes journal entries, responses to therapeutic prompts,
+personal insights, and any other written content you create within the platform. This
+information is among the most sensitive data we handle and receives the highest level of
+protection.
+Assessment Responses and Results: Our platform includes a comprehensive 30-
+question psychological evaluation measuring six dimensions of shadow work progress.
+Your responses to these assessments, along with the generated results and insights, are
+stored to track your progress over time and provide personalized recommendations.
+Emotional State Data: You may choose to log your current emotional states, including
+mood selections, intensity ratings, and contextual information about triggers or
+circumstances affecting your emotional well-being. This data helps our AI generate more
+relevant therapeutic prompts and track patterns in your emotional journey.
+Progress Tracking Information: We collect data about your engagement with various
+platform features, including completion of assessments, frequency of journaling,
+participation in guided exercises, and progress toward personal goals you've set within
+the platform.
+AI-Generated Content and Interactions: Our platform uses artificial intelligence to
+generate personalized therapeutic prompts, insights, and recommendations based on
+your input. We store both the AI-generated content and your interactions with it to
+improve the relevance and effectiveness of future recommendations.
+Therapeutic Goals and Preferences: Information about your personal development
+objectives, areas of focus for shadow work, preferred types of exercises or prompts, and
+other preferences that help us customize your experience.
+2.4 Technical Information
+To provide secure and reliable Services, we automatically collect certain technical
+information:
+Device Information: We collect information about the device you use to access our
+Services, including device type, operating system, browser type and version, screen
+resolution, and device identifiers. This information helps us optimize the platform for
+different devices and troubleshoot technical issues.
+IP Address and Location Data: We collect your IP address to provide security features,
+prevent fraud, and comply with legal requirements. We may derive general location
+information (such as city or region) from your IP address to provide location-relevant
+features, but we do not collect precise geolocation data without your explicit consent.
+Usage Patterns and Analytics: We collect information about how you interact with our
+Services, including pages visited, features used, time spent on different sections, click
+patterns, and navigation paths. This data helps us understand user behavior and
+improve the platform's usability and effectiveness.
+Performance and Error Logs: We automatically collect information about platform
+performance, including page load times, error messages, system crashes, and other
+technical issues. This data is essential for maintaining platform reliability and identifying
+areas for improvement.
+Session Information: We collect data about your sessions on the platform, including
+login times, session duration, and activity patterns. This information helps us provide
+security features and understand usage patterns.
+2.5 Information from Third Parties
+In addition to information you provide directly and Google authentication data, we may
+receive information from other sources:
+Authentication Providers: Beyond Google, we may support additional authentication
+providers in the future. Any information received from these providers will be limited to
+basic profile information necessary for account creation and authentication.
+Analytics and Service Providers: We may receive aggregated, anonymized information
+from our service providers about platform performance, user engagement patterns, and
+other metrics that help us improve our Services. This information does not include
+personally identifiable details.
+Legal and Safety Sources: In rare circumstances, we may receive information from law
+enforcement, legal authorities, or safety organizations if required by law or necessary to
+protect user safety.
+2.6 Cookies and Tracking Technologies
+We use various technologies to collect information automatically:
+Essential Cookies: These are necessary for the platform to function properly, including
+session management, authentication, and security features. These cookies cannot be
+disabled without affecting platform functionality.
+Analytics Cookies: We use analytics tools to understand how users interact with our
+platform. These cookies help us identify popular features, understand user journeys, and
+optimize the user experience.
+Preference Cookies: These cookies remember your settings and preferences, such as
+language selection, theme preferences, and other customization options.
+Security Cookies: We use cookies to detect and prevent fraudulent activity, protect
+against unauthorized access, and maintain platform security.
+We do not use advertising cookies or share cookie data with advertising networks. Our
+use of tracking technologies is limited to improving platform functionality, security, and
+user experience.
+3. How We Use Your Information
+This section provides a comprehensive explanation of how we use the information we
+collect, with specific attention to Google user data usage as required for OAuth
+verification compliance.
+3.1 How We Use Google User Data
+Google User Data Usage: We use your Google profile information (name, email address,
+profile picture) exclusively for account creation, authentication, and displaying your
+profile within our application. We will not use your Google data for any other purposes,
+including marketing, advertising, or sharing with third parties beyond what is explicitly
+disclosed in this policy.
+Specifically, we use Google user data for the following limited purposes:
+Account Creation and Management: Your Google email address serves as your unique
+account identifier, allowing you to create and access your ShadowPath account. Your
+name is used to personalize your experience and create your user profile within our
+platform.
+Authentication and Security: We use your Google authentication data to verify your
+identity when you log in, providing a secure and convenient access method that
+leverages Google's robust security infrastructure.
+Profile Personalization: Your Google profile picture and name are displayed within your
+ShadowPath profile to create a personalized experience and help you recognize your
+account across different platform features.
+Communication: We use your Google email address to send you important accountrelated communications, such as security notifications, password reset instructions, and
+critical platform updates. We do not use your Google email for marketing
+communications unless you separately opt in to such communications.
+We do not use your Google data for any purposes beyond providing you with the core
+authentication and personalization features of our shadow work therapy platform. We
+do not analyze your Google data for advertising purposes, do not share it with
+advertising networks, and do not use it to build marketing profiles or target
+advertisements.
+3.2 Primary Uses of Your Information
+Providing Core Services: The primary purpose for collecting your information is to
+deliver our AI-powered shadow work therapy services. This includes generating
+personalized therapeutic prompts based on your emotional state and progress,
+providing insights and analysis of your journal entries, tracking your psychological
+development over time, and offering customized recommendations for your personal
+growth journey.
+Personalization and Customization: We use your information to tailor the platform
+experience to your individual needs and preferences. This includes customizing the
+types of therapeutic prompts you receive, adjusting the platform interface to match your
+preferences, recommending relevant exercises and activities based on your goals, and
+providing insights that are specifically relevant to your personal development journey.
+Progress Tracking and Analytics: Your assessment responses, journal entries, and
+engagement data help us track your progress through your shadow work journey. We
+analyze patterns in your emotional states, identify areas of growth and challenge,
+provide visual representations of your progress over time, and generate insights about
+your psychological development patterns.
+AI Enhancement and Learning: We use aggregated, anonymized data to improve our AI
+algorithms and therapeutic content. This includes training our AI to generate more
+effective therapeutic prompts, improving the relevance of insights and
+recommendations, enhancing pattern recognition capabilities, and developing new
+features that better serve user needs. Importantly, this AI training uses only anonymized
+data that cannot be traced back to individual users.
+3.3 Platform Improvement and Development
+Service Enhancement: We analyze usage patterns and user feedback to continuously
+improve our Services. This includes identifying popular features and areas for
+expansion, understanding user journeys and optimizing the experience, detecting and
+resolving technical issues, and developing new therapeutic tools and resources.
+Research and Development: We may use aggregated, anonymized data for research
+purposes related to digital mental health, shadow work effectiveness, and personal
+development methodologies. This research helps us advance the field of digital
+therapeutics and improve our understanding of effective online psychological support.
+All research use of data is conducted with appropriate anonymization and aggregation
+to protect individual privacy.
+Quality Assurance: We use your information to ensure the quality and effectiveness of
+our Services, including monitoring platform performance and reliability, identifying and
+addressing user experience issues, ensuring the accuracy and relevance of AI-generated
+content, and maintaining high standards of therapeutic support.
+3.4 Communication and Support
+Customer Support: We use your contact information to provide customer support and
+respond to your inquiries. This includes troubleshooting technical issues, answering
+questions about platform features, providing guidance on using therapeutic tools
+effectively, and addressing any concerns about your account or privacy.
+Important Notifications: We use your email address to send critical communications
+about your account and our Services, including security alerts and account protection
+notifications, changes to our terms of service or privacy policy, platform maintenance
+and update announcements, and safety-related communications if we detect potential
+risks to your well-being.
+Optional Communications: With your explicit consent, we may send you additional
+communications such as newsletters about mental health and personal development,
+updates about new platform features and tools, educational content related to shadow
+work and psychological integration, and invitations to participate in research or
+feedback opportunities.
+3.5 Security and Legal Compliance
+Platform Security: We use your information to maintain the security and integrity of our
+platform, including detecting and preventing fraudulent activity, protecting against
+unauthorized access and cyber threats, monitoring for suspicious behavior or policy
+violations, and maintaining audit logs for security purposes.
+Legal Compliance: We may use your information to comply with applicable laws and
+regulations, including responding to legal requests and court orders, cooperating with
+law enforcement when legally required, meeting regulatory requirements for data
+protection and privacy, and protecting our legal rights and interests.
+Safety and Crisis Prevention: Given the mental health focus of our platform, we may
+use your information to identify potential safety concerns and provide appropriate
+resources. This includes detecting language or patterns that may indicate crisis
+situations, providing relevant crisis support resources and contact information, and, in
+extreme circumstances where we believe there is imminent risk of harm, contacting
+appropriate authorities or emergency services.
+3.6 Data Processing Legal Bases
+Under applicable privacy laws, we process your information based on several legal
+grounds:
+Consent: For certain types of data processing, particularly involving sensitive personal
+information, we rely on your explicit consent. This includes processing your mental
+health and wellness data for therapeutic purposes, using your information for research
+and development activities, and sending you optional marketing or educational
+communications.
+Contract Performance: We process information necessary to provide the Services
+you've requested and to fulfill our contractual obligations to you. This includes basic
+account management, providing core platform features, and delivering the therapeutic
+services you've signed up for.
+Legitimate Interests: We may process information based on our legitimate business
+interests, provided these interests do not override your privacy rights. This includes
+improving our Services, ensuring platform security, conducting business analytics, and
+developing new features that benefit our user community.
+Legal Obligations: We process information when required to comply with applicable
+laws, regulations, or legal processes. This includes maintaining records for regulatory
+compliance, responding to legal requests, and meeting data protection requirements.
+3.7 Automated Decision-Making and AI Processing
+Our platform uses artificial intelligence and automated systems to enhance your
+therapeutic experience. We want to be transparent about how these systems work:
+AI-Generated Therapeutic Content: Our AI analyzes your journal entries, assessment
+responses, and emotional state data to generate personalized therapeutic prompts and
+insights. This automated processing is designed to provide more relevant and effective
+support for your personal development journey.
+Pattern Recognition: We use automated systems to identify patterns in your emotional
+states, progress indicators, and engagement with platform features. These insights help
+you understand your psychological development and identify areas for focus.
+Risk Assessment: Our systems may automatically analyze content for potential safety
+concerns, such as language indicating crisis situations or self-harm risk. This automated
+monitoring is designed to ensure appropriate safety resources are provided when
+needed.
+You have the right to request human review of any automated decisions that
+significantly affect you, and you can contact us to discuss how our AI systems work and
+how they impact your experience on the platform.
+4. Information Sharing and Disclosure
+This section provides comprehensive details about when, how, and with whom we share
+your information, with specific attention to Google user data sharing requirements for
+OAuth verification compliance.
+4.1 Google User Data Sharing
+Google User Data Sharing Policy: We do not sell, trade, rent, or share your Google user
+data with any third parties. Your Google profile information (name, email address,
+profile picture) is used exclusively within our platform for authentication and
+personalization purposes. We do not transfer or disclose your Google data to third
+parties for any purpose other than those explicitly stated in this privacy policy.
+Specifically regarding Google user data:
+No Third-Party Sales or Transfers: We will never sell your Google user data to third
+parties, share it with advertising networks, provide it to data brokers or marketing
+companies, or use it for any commercial purposes beyond providing our core Services.
+Limited Service Provider Access: The only exception to our no-sharing policy involves
+essential service providers who require access to provide core platform functionality.
+These providers are bound by strict contractual obligations to protect your data and use
+it only for the specific services they provide to us.
+No Marketing or Advertising Use: We do not use your Google user data for marketing
+purposes, advertising targeting, building user profiles for commercial use, or any
+promotional activities beyond our direct Services.
+4.2 General Data Sharing Policy
+We maintain a strict policy of not selling, trading, or renting your personal information to
+third parties. We share your information only in the following limited circumstances, and
+always with appropriate safeguards to protect your privacy:
+4.3 Service Providers and Business Partners
+We work with carefully selected service providers who help us deliver and improve our
+Services. These providers have access to your information only to the extent necessary
+to perform their specific functions:
+Authentication Services: We use Clerk Auth for secure user management and Google
+OAuth integration. Clerk processes authentication data, session management
+information, and basic account details necessary to provide secure login functionality.
+Clerk is bound by strict data processing agreements and security requirements.
+AI and Machine Learning Services: We use OpenAI for AI-powered content generation
+and therapeutic prompt creation. Importantly, we do not share personal identifiers or
+sensitive personal information with OpenAI. We use anonymized, aggregated data
+patterns to generate therapeutic content, ensuring that your individual identity and
+specific personal details remain protected.
+Database and Hosting Services: We use Neon Database for secure data storage with
+encryption and Replit for hosting and infrastructure. These providers have access to
+encrypted data necessary to provide storage and hosting services but are contractually
+prohibited from accessing or using your personal information for any other purposes.
+Analytics and Performance Monitoring: We may use analytics services to understand
+platform performance and user experience. These services receive only aggregated,
+anonymized data that cannot be traced back to individual users.
+All service providers are required to: - Implement appropriate technical and
+organizational security measures - Use your information only for the specific services
+they provide to us - Not retain your information longer than necessary to provide their
+services - Not share your information with any other parties - Comply with applicable
+data protection laws and regulations
+4.4 Legal Requirements and Safety
+We may disclose your information in certain legal and safety circumstances:
+Legal Compliance: We may share your information when required by law, including
+responding to valid legal requests such as subpoenas, court orders, or search warrants;
+complying with regulatory investigations or audits; meeting legal obligations under
+applicable privacy laws; and cooperating with law enforcement when legally mandated.
+Safety and Emergency Situations: Given the mental health focus of our platform, we
+may share information in emergency situations where we believe there is an imminent
+risk of harm. This includes contacting emergency services if we detect immediate threats
+of self-harm or suicide, reaching out to mental health crisis professionals when
+appropriate, and providing information to authorities when legally required to prevent
+harm to you or others.
+Protection of Rights: We may share information to protect our legal rights and interests,
+including defending against legal claims or litigation, investigating potential violations of
+our terms of service, protecting against fraud, abuse, or security threats, and enforcing
+our agreements and policies.
+4.5 Business Transfers
+In the event of a merger, acquisition, sale of assets, or other business transfer, your
+information may be transferred to the new entity. In such circumstances:
+Advance Notice: We will provide advance notice of any such transfer and how it may
+affect your personal information Continued Protection: The acquiring entity will be
+required to honor the commitments made in this privacy policy Opt-Out Rights: You will
+have the opportunity to delete your account and data before any transfer if you do not
+wish your information to be transferred Regulatory Compliance: Any transfer will
+comply with applicable data protection laws and regulations
+4.6 Aggregated and Anonymized Data
+We may share aggregated, anonymized data that cannot be used to identify individual
+users:
+Research and Development: We may share anonymized insights about digital mental
+health trends, therapeutic effectiveness patterns, and user engagement metrics with
+researchers, academic institutions, or industry partners to advance the field of digital
+therapeutics.
+Platform Improvement: We may use aggregated data to benchmark our Services
+against industry standards, identify areas for improvement, and develop new features
+that benefit the broader user community.
+Public Health Insights: We may contribute anonymized data to public health research
+or policy development related to mental health and digital wellness, always ensuring
+that individual privacy is protected.
+4.7 User-Directed Sharing
+We may share your information when you explicitly direct us to do so:
+Integration with Other Services: If you choose to connect your ShadowPath account
+with other mental health or wellness platforms, we will share only the information
+necessary for that integration and only with your explicit consent.
+Healthcare Provider Sharing: If you choose to share your progress or insights with a
+healthcare provider or therapist, we will provide the specific information you request us
+to share, with clear documentation of what is being shared and with whom.
+Export and Portability: You can request to export your data for use with other services
+or platforms, and we will provide your information in a portable format as required by
+applicable privacy laws.
+4.8 Consent and Control
+For any sharing beyond what is described in this policy:
+Explicit Consent: We will obtain your explicit consent before sharing your information
+for any new purposes or with any new parties Granular Control: You will have the ability
+to control what information is shared and with whom Withdrawal Rights: You can
+withdraw your consent for information sharing at any time, though this may affect our
+ability to provide certain Services Transparency: We will clearly explain the purpose,
+scope, and duration of any information sharing before obtaining your consent
+4.9 International Transfers
+Your information may be processed and stored in countries outside your residence:
+Adequate Protection: We ensure that any international transfers of your information are
+protected by appropriate safeguards, such as standard contractual clauses, adequacy
+decisions, or other legally recognized transfer mechanisms.
+Service Provider Locations: Our service providers may be located in different countries,
+but all are required to provide adequate protection for your information regardless of
+their location.
+Your Rights: International transfers do not affect your rights under applicable privacy
+laws, and you can contact us with questions about how your information is protected
+during international transfers.
+4.10 Data Sharing Transparency
+We are committed to transparency about our data sharing practices:
+Regular Reviews: We regularly review our data sharing practices and service provider
+relationships to ensure they continue to meet our privacy standards Impact
+Assessments: We conduct privacy impact assessments before entering into new data
+sharing arrangements User Notification: We will notify you of any material changes to
+our data sharing practices Accountability: We maintain records of our data sharing
+activities and can provide information about how your data has been shared upon
+request
+5. Data Security and Protection
+We implement comprehensive security measures to protect your information, including
+Google user data, recognizing the sensitive nature of mental health and personal
+development information.
+5.1 How We Protect Your Data
+Comprehensive Security Framework: We implement industry-standard security
+measures to protect your information, including Google user data, through multiple
+layers of protection designed to prevent unauthorized access, disclosure, alteration, or
+destruction.
+Our security framework includes:
+End-to-End Encryption: All sensitive data transmission and storage utilizes advanced
+encryption protocols. We employ AES-256 encryption for data at rest, ensuring that your
+journal entries, assessment responses, and other sensitive information are protected
+even if our storage systems were compromised. For data in transit, we use TLS 1.3 with
+Perfect Forward Secrecy, providing the highest level of protection for information
+moving between your device and our servers.
+Secure Authentication Infrastructure: We utilize Clerk Auth with OAuth 2.0 protocols
+for user authentication, providing enterprise-grade security for account access. This
+includes multi-factor authentication options, secure session management, and
+protection against common authentication attacks such as credential stuffing and brute
+force attempts.
+Database Security: Our PostgreSQL databases are encrypted and hosted in secure cloud
+infrastructure with strict access controls. Database access is limited to authorized
+personnel and automated systems, with all access logged and monitored for suspicious
+activity.
+Network Security: All data transfers occur over HTTPS encryption, and our
+infrastructure includes firewalls, intrusion detection systems, and network monitoring to
+protect against unauthorized access and cyber threats.
+5.2 Technical Safeguards
+Access Controls: We implement strict access controls to ensure that only authorized
+personnel can access your information, and only to the extent necessary for their job
+functions. This includes role-based access permissions, regular access reviews, and
+immediate revocation of access when personnel leave or change roles.
+Data Segregation: We maintain logical separation between different types of data and
+different user accounts, ensuring that your information cannot be accidentally accessed
+by other users or mixed with other data sets.
+Backup and Recovery: We maintain secure, encrypted backups of your data to protect
+against data loss while ensuring that backup systems maintain the same security
+standards as our primary systems.
+Vulnerability Management: We conduct regular security assessments, penetration
+testing, and vulnerability scans to identify and address potential security weaknesses
+before they can be exploited.
+Security Monitoring: We employ 24/7 security monitoring systems that detect and
+respond to potential threats, unusual access patterns, and other security incidents in
+real-time.
+5.3 Organizational Safeguards
+Employee Training: All employees with access to user data receive comprehensive
+security training, including education about data protection principles, recognition of
+social engineering attacks, proper handling of sensitive information, and incident
+response procedures.
+Background Checks: Personnel with access to sensitive user data undergo appropriate
+background checks and security clearance processes.
+Confidentiality Agreements: All employees, contractors, and service providers are
+bound by strict confidentiality agreements that legally require them to protect user
+information and prohibit unauthorized use or disclosure.
+Incident Response: We maintain a comprehensive incident response plan that includes
+procedures for detecting security breaches, containing and mitigating damage, notifying
+affected users and authorities as required by law, and implementing corrective
+measures to prevent future incidents.
+5.4 Data Protection Mechanisms for Sensitive Data
+Given the sensitive nature of mental health information, we implement additional
+protection mechanisms:
+Data Minimization: We collect and retain only the minimum amount of information
+necessary to provide our Services, reducing the potential impact of any security
+incident.
+Anonymization and Pseudonymization: Where possible, we use anonymization and
+pseudonymization techniques to protect your identity while still enabling us to provide
+personalized services and improve our platform.
+Secure Data Processing: Our AI and analytics systems are designed to process your
+information in secure environments with additional access controls and monitoring.
+Regular Security Audits: We conduct regular internal and external security audits
+specifically focused on the protection of sensitive mental health data, ensuring our
+safeguards remain effective against evolving threats.
+5.5 Post-Quantum Cryptography Readiness
+Future-Proofing: In preparation for emerging quantum computing threats, we are
+implementing post-quantum cryptography measures, particularly for EU user data
+where this will be required under GDPR by 2026. We use CRYSTALS-Kyber encryption for
+forward-looking protection against quantum computing attacks.
+Continuous Updates: We continuously monitor developments in cryptographic
+standards and update our security measures to maintain protection against both current
+and emerging threats.
+5.6 Third-Party Security
+Service Provider Requirements: All third-party service providers are required to
+implement security measures that meet or exceed our own standards. This includes
+contractual obligations for data protection, regular security assessments, and
+compliance with applicable security frameworks.
+Due Diligence: We conduct thorough security assessments of all service providers
+before engaging them and perform regular reviews to ensure continued compliance with
+our security requirements.
+Data Processing Agreements: All service providers sign comprehensive data processing
+agreements that specify security requirements, incident notification procedures, and
+liability for security breaches.
+5.7 User Security Responsibilities
+While we implement comprehensive security measures, your security also depends on
+your actions:
+Account Security: You are responsible for maintaining the security of your account
+credentials, including using strong, unique passwords and enabling multi-factor
+authentication when available.
+Device Security: We recommend keeping your devices secure with up-to-date operating
+systems, security software, and screen locks to protect your information when accessing
+our Services.
+Suspicious Activity: Please report any suspicious activity on your account or potential
+security concerns to our support team immediately.
+Safe Browsing: Always access our Services through official channels and be cautious of
+phishing attempts or fraudulent communications claiming to be from ShadowPath.
+5.8 Security Incident Response
+Detection and Response: Our security monitoring systems are designed to detect
+potential incidents quickly, and our response team is trained to contain and mitigate any
+security threats.
+User Notification: In the event of a security incident that may affect your personal
+information, we will notify you promptly in accordance with applicable laws and
+regulations, typically within 72 hours of discovering the incident.
+Regulatory Notification: We will notify relevant regulatory authorities of security
+incidents as required by applicable data protection laws.
+Remediation: Following any security incident, we conduct thorough investigations to
+understand the cause and implement additional safeguards to prevent similar incidents
+in the future.
+5.9 Compliance and Certifications
+Regulatory Compliance: Our security measures are designed to comply with applicable
+data protection regulations, including GDPR, CCPA, and other state privacy laws.
+Industry Standards: We align our security practices with recognized industry standards
+and frameworks, including ISO 27001 principles and NIST Cybersecurity Framework
+guidelines.
+Regular Assessments: We undergo regular security assessments and audits to verify the
+effectiveness of our security measures and identify areas for improvement.
+5.10 Continuous Improvement
+Security Evolution: We continuously evaluate and improve our security measures in
+response to evolving threats, new technologies, and changing regulatory requirements.
+User Feedback: We welcome feedback from users about potential security concerns or
+suggestions for improving our security practices.
+Industry Collaboration: We participate in industry security initiatives and share threat
+intelligence with other organizations to improve overall cybersecurity in the digital
+health space.
+Investment in Security: We maintain ongoing investment in security technologies,
+personnel, and training to ensure that our protection measures remain state-of-the-art
+and effective against emerging threats.
+6. Your Rights and Choices
+You have significant rights and control over your personal information. This section
+outlines the various rights available to you under applicable privacy laws and how to
+exercise them.
+6.1 Universal User Rights
+Regardless of your location, we provide all users with comprehensive rights over their
+personal information:
+Right to Access: You have the right to request a copy of the personal information we
+hold about you. This includes your account information, journal entries, assessment
+results, usage data, and any other information we have collected. We will provide this
+information in a clear, understandable format within 30 days of your request.
+Right to Correction: If you believe any of your personal information is inaccurate or
+incomplete, you have the right to request that we correct or update it. This includes
+updating your profile information, correcting journal entries, or modifying assessment
+responses. You can make many of these corrections directly through your account
+settings, or you can contact us for assistance.
+Right to Deletion: You have the right to request deletion of your personal information in
+certain circumstances. This includes when the information is no longer necessary for the
+purposes for which it was collected, when you withdraw consent for processing, or when
+you object to processing and we have no overriding legitimate grounds to continue.
+Please note that some information may need to be retained for legal compliance or
+safety reasons.
+Right to Data Portability: You have the right to receive your personal information in a
+structured, commonly used, and machine-readable format. You can also request that we
+transfer this information directly to another service provider where technically feasible.
+This right helps ensure you can move your data if you choose to use a different platform.
+Right to Object: You have the right to object to certain types of processing of your
+personal information, particularly processing based on legitimate interests or for direct
+marketing purposes. We will stop processing your information unless we can
+demonstrate compelling legitimate grounds that override your interests.
+Right to Restrict Processing: In certain circumstances, you have the right to request
+that we limit how we process your personal information. This might apply when you
+contest the accuracy of the information, when processing is unlawful but you prefer
+restriction to deletion, or when you need the information for legal claims.
+6.2 Consent Management
+Granular Consent Controls: Our platform provides detailed consent management tools
+that allow you to control exactly how your information is used:
+Therapeutic Data Processing: You can control whether we use your journal entries
+and assessment responses for AI-powered insights and recommendations
+Analytics and Improvement: You can choose whether your usage data is included
+in aggregated analytics used to improve our Services
+Research Participation: You can opt in or out of having your anonymized data
+included in research studies
+Communication Preferences: You can control what types of communications you
+receive from us
+Consent Withdrawal: You can withdraw your consent for any processing activity at any
+time. Withdrawing consent will not affect the lawfulness of processing based on consent
+before its withdrawal, but it will stop future processing for that purpose.
+•
+•
+•
+• 
+Dynamic Consent Interface: Our platform includes toggle-based permissions that allow
+you to easily modify your consent preferences at any time through your account
+settings.
+6.3 Account and Data Management
+Account Settings: You have comprehensive control over your account through our userfriendly settings interface:
+Profile Management: Update your personal information, preferences, and account
+settings
+Privacy Controls: Adjust your privacy settings and consent preferences
+Security Settings: Manage your password, enable multi-factor authentication, and
+review account security
+Communication Preferences: Control what emails and notifications you receive
+Data Export: You can export your data at any time through your account settings. This
+includes:
+Complete Data Export: A comprehensive file containing all your personal
+information
+Selective Export: Choose specific types of data to export (e.g., only journal entries
+or only assessment results)
+Multiple Formats: Data can be exported in various formats including JSON, CSV,
+and PDF
+Account Deletion: You can delete your account and all associated data at any time. This
+process:
+Immediate Effect: Your account is deactivated immediately upon request
+Data Deletion Timeline: All personal data is permanently deleted within 30 days
+Retention Exceptions: Some data may be retained longer if required by law or for
+safety reasons
+Confirmation Process: We provide a confirmation process to ensure account
+deletion is intentional
+6.4 Communication and Marketing Controls
+Email Preferences: You have complete control over the communications you receive
+from us:
+Transactional Emails: Essential account and security notifications (cannot be
+disabled for active accounts)
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+• 
+Product Updates: Information about new features and platform improvements
+Educational Content: Mental health and personal development resources
+Research Invitations: Opportunities to participate in studies or provide feedback
+Opt-Out Mechanisms: Every marketing communication includes clear opt-out
+instructions, and you can also manage your preferences through your account settings
+or by contacting us directly.
+Granular Controls: You can choose to receive some types of communications while
+opting out of others, giving you precise control over your communication experience.
+6.5 Rights Under Specific Privacy Laws
+GDPR Rights (EU Residents): If you are located in the European Union, you have
+additional rights under the General Data Protection Regulation:
+Right to Lodge a Complaint: You can file a complaint with your local data
+protection authority if you believe we have violated your privacy rights
+Right to Judicial Remedy: You have the right to seek judicial remedy if you believe
+your rights have been infringed
+Enhanced Consent Requirements: We obtain explicit consent for processing
+sensitive personal data
+Data Protection Officer Contact: You can contact our Data Protection Officer with
+privacy-related questions or concerns
+CCPA Rights (California Residents): If you are a California resident, you have specific
+rights under the California Consumer Privacy Act:
+Right to Know: Detailed information about what personal information we collect,
+use, and share
+Right to Delete: Request deletion of personal information, subject to certain
+exceptions
+Right to Opt-Out: Opt out of the sale of personal information (note: we do not sell
+personal information)
+Right to Non-Discrimination: We will not discriminate against you for exercising
+your privacy rights
+State Privacy Law Rights: Residents of states with comprehensive privacy laws (Iowa,
+Delaware, Nebraska, New Hampshire, New Jersey, Tennessee, Minnesota, Maryland)
+have similar rights including access, correction, deletion, and data portability.
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+• 
+6.6 Exercising Your Rights
+How to Make Requests: You can exercise your privacy rights through several methods:
+Account Settings: Many rights can be exercised directly through your account
+settings
+Privacy Dashboard: Our comprehensive privacy dashboard provides centralized
+control over your data and privacy preferences
+Email Request: Contact us at privacy@shadowpath.life with specific requests
+Support System: Use our in-platform support system to submit privacy-related
+requests
+Identity Verification: To protect your privacy, we may need to verify your identity before
+processing certain requests. This typically involves confirming your email address and
+may include additional verification steps for sensitive requests.
+Response Timeline: We respond to privacy requests within the timeframes required by
+applicable law:
+Standard Requests: Within 30 days for most requests
+Complex Requests: Up to 60 days for complex requests, with notification of the
+extension
+Urgent Requests: Expedited processing for urgent safety or security concerns
+No Cost: We do not charge fees for processing privacy requests, though we may charge
+reasonable fees for excessive or repetitive requests as permitted by law.
+6.7 Automated Decision-Making Rights
+Right to Human Review: You have the right to request human review of any automated
+decisions that significantly affect you, including:
+AI-Generated Insights: Review of therapeutic recommendations or insights
+generated by our AI systems
+Risk Assessments: Human evaluation of any automated safety or risk assessments
+Content Moderation: Appeal of any automated content moderation decisions
+Explanation Rights: You can request explanations of how our automated systems work
+and how they impact your experience on the platform.
+Opt-Out Options: Where possible, you can opt out of certain types of automated
+decision-making while still using core platform features.
+•
+•
+•
+•
+•
+•
+•
+•
+•
+• 
+6.8 Special Considerations for Mental Health Data
+Therapeutic Continuity: When exercising your rights, we consider the potential impact
+on your therapeutic journey and may provide recommendations for maintaining
+continuity of care.
+Safety Considerations: In rare cases, we may need to retain certain information for
+safety reasons even after a deletion request, such as records of crisis interventions or
+safety concerns.
+Professional Consultation: For complex requests involving mental health data, we may
+recommend consulting with a mental health professional to ensure your decisions
+support your overall well-being.
+6.9 Limitations and Exceptions
+Legal Requirements: Some rights may be limited by legal requirements, such as:
+Retention Obligations: Legal requirements to retain certain information for
+specific periods
+Safety Exceptions: Retention of information necessary to protect your safety or
+the safety of others
+Fraud Prevention: Information needed to prevent fraud or abuse of our Services
+Technical Limitations: Some rights may be subject to technical limitations:
+Backup Systems: Information in backup systems may take additional time to
+delete
+Aggregated Data: Information that has been aggregated or anonymized may not
+be subject to individual rights
+Third-Party Systems: Information processed by third-party service providers may
+require additional time to modify or delete
+Balancing Interests: We balance your privacy rights with other important interests such
+as safety, security, and legal compliance, always seeking to maximize your privacy while
+meeting our other obligations.
+7. Data Retention and Deletion
+This section outlines our data retention practices, deletion procedures, and how we
+balance various legal requirements while respecting your privacy rights.
+•
+•
+•
+•
+•
+• 
+7.1 Data Retention Policy
+How Long We Keep Your Data: We retain your personal information, including Google
+user data, for as long as your account is active or as needed to provide our Services. We
+store your personal information for a period of time that is consistent with our business
+purposes and legal requirements, but we do not retain information longer than
+necessary.
+Our retention practices are guided by several principles:
+Purpose Limitation: We retain information only as long as it serves the original purpose
+for which it was collected or a compatible purpose that you have been informed about.
+Legal Compliance: We retain information for periods required by applicable laws and
+regulations, including data protection laws, financial regulations, and safety
+requirements.
+User Benefit: We consider whether continued retention provides ongoing benefit to you,
+such as maintaining your therapeutic progress history or enabling you to resume your
+personal development journey.
+Risk Management: We evaluate the privacy risks of continued retention against the
+benefits, regularly reviewing our retention practices to ensure they remain appropriate.
+7.2 Specific Retention Periods
+Google User Data: We retain your Google profile information (name, email address,
+profile picture) for as long as your account remains active. Upon account deletion,
+Google user data is permanently deleted within 30 days, except where longer retention is
+required or permitted by law.
+Account Information: Basic account information including your profile, preferences,
+and settings is retained for the duration of your account and deleted within 30 days of
+account closure.
+Journal Entries and Therapeutic Content: Your journal entries, reflections, and other
+therapeutic content are retained until you delete them individually or close your
+account. This information is central to your therapeutic journey and progress tracking,
+so we maintain it to support continuity of your personal development work.
+Assessment Data: Results from psychological assessments and evaluations are retained
+for analytical and progress tracking purposes unless you specifically request deletion.
+This data helps us understand the effectiveness of our therapeutic approaches and
+provide better insights over time.
+Usage and Analytics Data: Technical logs, usage patterns, and analytics data are
+automatically deleted after 90 days unless aggregated and anonymized for platform
+improvement purposes.
+Communication Records: Records of your communications with our support team are
+retained for 2 years to ensure quality of service and resolve any ongoing issues.
+Legal Compliance Data: Information retained for legal compliance purposes is kept for
+the minimum period required by applicable law, typically ranging from 1-7 years
+depending on the specific legal requirement.
+7.3 Data Deletion Process
+User-Initiated Deletion: You may request deletion of your account and data at any time
+by contacting us at privacy@shadowpath.life or through your account settings. Our
+deletion process includes:
+Immediate Deactivation: Your account is immediately deactivated upon receiving a
+deletion request, preventing further access to your information.
+Systematic Deletion: We systematically delete your information from all our systems,
+including primary databases, backup systems, and any cached data.
+Verification Process: We provide confirmation once the deletion process is complete,
+typically within 30 days of your request.
+Secure Destruction: All deleted data is securely destroyed using industry-standard data
+destruction methods to ensure it cannot be recovered.
+7.4 Exceptions to Deletion
+Legal Retention Requirements: Some information may be retained longer than our
+standard retention periods when required by law:
+Regulatory Compliance: Information required for compliance with financial, tax, or
+other regulatory requirements may be retained for periods specified by applicable law.
+Legal Proceedings: Information relevant to ongoing or potential legal proceedings may
+be retained until the matter is resolved.
+Safety and Security: Information necessary to protect the safety of users or prevent
+fraud may be retained for extended periods.
+Anonymized Data: Information that has been properly anonymized and cannot be
+linked back to you may be retained indefinitely for research and platform improvement
+purposes.
+7.5 Balancing Conflicting Requirements
+GDPR vs. Other Legal Requirements: We recognize that different privacy laws may
+have conflicting requirements regarding data retention and deletion. Our approach to
+resolving these conflicts includes:
+Data Silos: We maintain separate data storage systems for users in different jurisdictions
+when necessary to comply with conflicting legal requirements. For example, EU user
+data may be stored separately to enable compliance with GDPR's Right to Erasure while
+maintaining compliance with other retention requirements for non-EU users.
+Consent-Based Retention: We offer users choices about retention periods for nonessential data, allowing you to select retention periods that align with your preferences
+while meeting our legal obligations.
+Jurisdictional Analysis: We analyze the applicable laws for each user based on their
+location and the nature of the data to determine the appropriate retention period and
+deletion procedures.
+Legal Basis Documentation: We maintain clear documentation of the legal basis for
+retaining information beyond standard periods, ensuring transparency and
+accountability in our retention decisions.
+7.6 Automated Deletion Processes
+Scheduled Reviews: We conduct regular automated reviews of stored data to identify
+information that has exceeded its retention period and can be safely deleted.
+Progressive Deletion: For some types of data, we implement progressive deletion
+where older information is automatically removed while more recent information is
+retained.
+User Notifications: We may notify you before automatically deleting information that
+might be important to your therapeutic journey, giving you the opportunity to export or
+preserve it if desired.
+Audit Trails: We maintain audit trails of our deletion activities to ensure compliance with
+our retention policies and applicable legal requirements.
+7.7 Backup and Archive Management
+Backup Retention: Information in backup systems follows the same retention principles
+as primary data, though technical limitations may result in slightly longer retention
+periods for backup data.
+Archive Policies: For information that must be retained for legal compliance, we use
+secure archival systems with restricted access and enhanced security measures.
+Restoration Procedures: In rare cases where information needs to be restored from
+backups (such as for legal proceedings), we have procedures to ensure that only
+necessary information is restored and that privacy rights are protected.
+7.8 Third-Party Data Retention
+Service Provider Requirements: Our service providers are contractually required to
+follow retention and deletion schedules that align with our policies and your rights.
+Data Processing Agreements: All third-party processors sign agreements that specify
+retention periods, deletion procedures, and requirements for returning or destroying
+data upon termination of services.
+Monitoring Compliance: We regularly audit our service providers to ensure they are
+complying with agreed-upon retention and deletion requirements.
+7.9 User Control Over Retention
+Granular Deletion: You can delete specific types of information without closing your
+entire account, such as:
+Individual Journal Entries: Delete specific journal entries while keeping others
+Assessment Results: Remove specific assessment results from your profile
+Usage History: Clear your usage and activity history
+Communication Records: Request deletion of specific support interactions
+Retention Preferences: Where legally permissible, you can set preferences for how long
+different types of information are retained:
+Therapeutic Content: Choose retention periods for journal entries and reflections
+Analytics Data: Opt for shorter retention periods for usage and analytics data
+Communication History: Set preferences for how long support communications
+are kept
+•
+•
+•
+•
+•
+•
+• 
+Export Before Deletion: We provide tools to export your information before deletion,
+allowing you to maintain personal copies while removing data from our systems.
+7.10 Transparency and Accountability
+Retention Schedule Publication: We maintain and publish clear retention schedules
+that specify how long different types of information are kept and the basis for these
+retention periods.
+Regular Policy Reviews: We regularly review and update our retention policies to
+ensure they remain appropriate, legally compliant, and aligned with user expectations.
+User Inquiries: You can contact us at any time to inquire about the retention status of
+your specific information and request details about why certain information is being
+retained.
+Compliance Reporting: We maintain internal records of our retention and deletion
+activities and can provide reports to regulatory authorities as required by applicable law.
+7.11 Special Considerations for Mental Health Data
+Therapeutic Continuity: When considering retention periods for therapeutic content,
+we balance your privacy rights with the potential value of maintaining your progress
+history for continued therapeutic benefit.
+Crisis Information: Information related to mental health crises or safety concerns may
+be retained longer than other information to ensure appropriate follow-up care and
+safety monitoring.
+Research Value: With appropriate anonymization, some therapeutic data may be
+retained longer for research purposes that could benefit the broader mental health
+community, but only with your explicit consent.
+Professional Recommendations: We may provide guidance about the therapeutic
+implications of deleting certain information, helping you make informed decisions about
+your data retention preferences.
+8. International Data Transfers
+Your information may be processed and stored in countries outside your residence. We
+ensure appropriate safeguards are in place to protect your information in accordance
+with this Privacy Policy and applicable law.
+8.1 Cross-Border Data Processing
+Global Service Delivery: To provide our Services effectively, your information may be
+transferred to, processed, and stored in countries other than your country of residence.
+This includes transfers to countries where our service providers, hosting infrastructure,
+or business operations are located.
+Adequate Protection Standards: We ensure that any international transfers of your
+information are protected by appropriate safeguards that provide a level of protection
+equivalent to that required by applicable privacy laws. These safeguards include:
+Standard Contractual Clauses: We use European Commission-approved Standard
+Contractual Clauses (SCCs) for transfers of personal data from the European Economic
+Area to countries that do not have an adequacy decision.
+Adequacy Decisions: Where available, we rely on adequacy decisions made by relevant
+authorities that recognize certain countries as providing adequate protection for
+personal data.
+Binding Corporate Rules: For transfers within our corporate group, we implement
+binding corporate rules that ensure consistent protection standards across all
+jurisdictions.
+Additional Safeguards: We implement supplementary measures where necessary to
+ensure that transferred data receives adequate protection, including enhanced
+encryption, access controls, and contractual protections.
+8.2 Service Provider Locations
+Primary Infrastructure: Our primary hosting and database infrastructure is located in
+secure data centers that comply with international security standards and applicable
+data protection requirements.
+Authentication Services: Clerk Auth, our authentication provider, processes data in
+accordance with applicable privacy laws and maintains appropriate safeguards for
+international data transfers.
+AI Processing: OpenAI services may process anonymized data in various locations, but
+we ensure that no personally identifiable information is transferred for AI processing
+purposes.
+Backup and Disaster Recovery: Our backup and disaster recovery systems may be
+located in different countries to ensure business continuity, but all locations maintain
+equivalent security and privacy protections.
+8.3 Legal Basis for Transfers
+Necessity for Service Provision: Many international transfers are necessary to provide
+the Services you have requested, such as hosting your data in secure cloud
+infrastructure or processing payments through international payment systems.
+Legitimate Interests: Some transfers are based on our legitimate interests in providing
+efficient, secure, and reliable Services, provided that these interests do not override your
+privacy rights.
+Consent: For certain types of transfers, particularly those involving sensitive data or
+transfers to countries without adequacy decisions, we may seek your explicit consent.
+Legal Compliance: Some transfers may be necessary to comply with legal obligations or
+to protect vital interests.
+8.4 Your Rights Regarding International Transfers
+Information Rights: You have the right to obtain information about international
+transfers of your personal data, including the countries involved, the safeguards in
+place, and the legal basis for the transfer.
+Objection Rights: You may object to certain international transfers, particularly those
+based on legitimate interests, though this may affect our ability to provide certain
+Services.
+Complaint Rights: You can file complaints with relevant data protection authorities if
+you believe international transfers of your data do not comply with applicable law.
+9. Children's Privacy
+We are committed to protecting the privacy of children and complying with applicable
+children's privacy laws.
+9.1 Age Restrictions
+Minimum Age Requirement: Our Services are not intended for individuals under 18
+years of age. We do not knowingly collect personal information from children under 13
+years of age, and we strongly discourage use of our Services by anyone under 18 without
+appropriate adult supervision and consent.
+Age Verification: While we do not require formal age verification for account creation,
+we rely on users to provide accurate age information and comply with our terms of
+service regarding minimum age requirements.
+Parental Guidance: We recommend that individuals between 13 and 18 years of age use
+our Services only with parental guidance and supervision, given the sensitive nature of
+mental health and personal development content.
+9.2 COPPA Compliance
+No Knowing Collection: We do not knowingly collect, use, or disclose personal
+information from children under 13 years of age. If we discover that we have
+inadvertently collected such information, we will take immediate steps to delete it.
+Parental Rights: If you are a parent or guardian and believe that your child under 13 has
+provided personal information to us, please contact us immediately at
+privacy@shadowpath.life. We will investigate the matter and take appropriate action,
+including deleting the child's information from our systems.
+Verification Procedures: If we receive a report that a user may be under 13, we will
+investigate and may request age verification. If we cannot verify that the user is 13 or
+older, we will terminate the account and delete all associated information.
+9.3 Enhanced Protections for Minors
+Content Appropriateness: Our platform includes content and therapeutic approaches
+that are designed for adult users. We do not modify our content for younger users, which
+is another reason why our Services are not appropriate for children.
+Crisis Resources: Our crisis support resources include specialized resources for young
+people, and we maintain protocols for handling potential safety concerns involving
+minors.
+Reporting Mechanisms: We provide clear mechanisms for reporting concerns about
+underage users or inappropriate content that might be accessed by minors.
+9.4 Educational and Institutional Use
+Supervised Access: In educational or therapeutic settings where our platform might be
+used with appropriate supervision, we require that institutions obtain proper consent
+from parents or guardians and implement additional safeguards for minor users.
+Institutional Agreements: Any institutional use involving minors requires special
+agreements that address additional privacy protections, parental consent requirements,
+and enhanced safety measures.
+10. State-Specific Privacy Rights
+Residents of certain U.S. states have additional privacy rights under state privacy laws.
+This section outlines these rights and how to exercise them.
+10.1 California Consumer Privacy Act (CCPA) Rights
+Right to Know: California residents have the right to know what personal information
+we collect, use, disclose, and sell about them. This includes the categories of
+information, the sources from which it's collected, the business purposes for collection,
+and the categories of third parties with whom it's shared.
+Right to Delete: You can request that we delete your personal information, subject to
+certain exceptions for legal compliance, fraud prevention, and other specified purposes.
+Right to Opt-Out of Sale: We do not sell personal information as defined by the CCPA,
+so there is no need to opt out of sales. However, we provide clear notice of this policy
+and mechanisms to contact us if you have concerns.
+Right to Non-Discrimination: We will not discriminate against you for exercising your
+CCPA rights, including by denying Services, charging different prices, or providing
+different levels of service quality.
+10.2 Virginia Consumer Data Protection Act (VCDPA) Rights
+Consumer Rights: Virginia residents have rights to access, correct, delete, and obtain
+copies of their personal data, as well as the right to opt out of certain types of processing
+including targeted advertising and profiling.
+Sensitive Data Protections: The VCDPA provides enhanced protections for sensitive
+personal data, including health information, which receives additional consent
+requirements and processing limitations.
+10.3 New State Privacy Laws (2025)
+Iowa, Delaware, Nebraska, New Hampshire: Residents of these states have
+comprehensive privacy rights similar to those provided under the CCPA and VCDPA,
+including access, correction, deletion, and data portability rights.
+New Jersey, Tennessee, Minnesota, Maryland: These states have implemented privacy
+laws with varying effective dates throughout 2025, providing residents with enhanced
+privacy rights and protections.
+Uniform Application: While state laws vary in their specific requirements, we apply
+consistent privacy protections to all users regardless of their state of residence, often
+providing the highest level of protection required by any applicable law.
+10.4 Exercising State Privacy Rights
+Request Methods: You can exercise your state privacy rights through the same methods
+available for all privacy requests: through your account settings, our privacy dashboard,
+email to privacy@shadowpath.life, or our support system.
+Identity Verification: We may require identity verification for certain requests to protect
+against fraudulent requests and ensure we're responding to the correct individual.
+Response Timeframes: We respond to state privacy rights requests within the
+timeframes required by applicable state law, typically 30-45 days depending on the
+specific state and type of request.
+Appeals Process: If you're not satisfied with our response to a privacy request, you can
+appeal our decision by contacting us with additional information or by filing a complaint
+with your state's attorney general or relevant regulatory authority.
+11. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time to reflect changes in our practices,
+technology, legal requirements, or other factors.
+11.1 Notification of Changes
+Material Changes: We will notify you of any material changes to this Privacy Policy by
+posting the new Privacy Policy on this page and updating the "Last Updated" date. For
+significant changes that materially affect your privacy rights, we may also send you an
+email notification.
+Google User Data Changes: Any changes to how we handle Google user data will be
+prominently disclosed and, where required, will require your renewed consent before
+implementation.
+Advance Notice: When possible, we will provide advance notice of changes to give you
+time to review the updated policy and make any necessary adjustments to your account
+or privacy settings.
+11.2 Your Acceptance
+Continued Use: Your continued use of our Services after any changes to this Privacy
+Policy constitutes acceptance of the updated policy. If you do not agree with the
+changes, you should discontinue use of our Services and may delete your account.
+Active Consent: For certain types of changes, particularly those involving new uses of
+sensitive data or changes to Google user data handling, we may require your active
+consent before implementing the changes.
+11.3 Policy Versioning
+Version Control: We maintain version control of our Privacy Policy to track changes over
+time and ensure transparency about what has changed and when.
+Historical Versions: Previous versions of our Privacy Policy are available upon request,
+allowing you to understand how our practices have evolved over time.
+12. Contact Us
+If you have any questions about this Privacy Policy, our privacy practices, or how to
+exercise your privacy rights, please contact us using the information below.
+12.1 Privacy Contact Information
+Email: privacy@shadowpath.life
+Subject Line: For faster processing, please include "Privacy Inquiry" in your subject line
+Response Time: We typically respond to privacy inquiries within 48 hours
+Mailing Address:
+ShadowPath Privacy Team
+[Physical address to be provided]
+12.2 Data Protection Officer
+For users in the European Union or those with GDPR-related inquiries, you can contact
+our Data Protection Officer:
+Email: dpo@shadowpath.life
+Scope: GDPR compliance, EU privacy rights, international data transfers
+12.3 Regulatory Contacts
+For California Residents: If you have concerns about our privacy practices that we
+cannot resolve, you may contact the California Attorney General's Office at https://
+oag.ca.gov/contact/consumer-complaint-against-business-or-company
+For EU Residents: You have the right to lodge a complaint with your local data
+protection authority. A list of EU data protection authorities is available at https://
+edpb.europa.eu/about-edpb/board/members_en
+For Other State Residents: Contact information for state attorneys general and privacy
+regulators is available through your state government websites.
+12.4 Crisis and Safety Resources
+Crisis Support: If you are experiencing a mental health crisis, please contact: -
+Emergency Services: 911 (US) or your local emergency number - 988 Suicide & Crisis
+Lifeline: 988 (US) - Crisis Text Line: Text HOME to 741741
+Safety Concerns: If you have concerns about your safety or the safety of another user,
+please contact us immediately at safety@shadowpath.life or use the emergency contact
+features within our platform.
+Effective Date: June 18, 2025
+Last Updated: June 18, 2025
+Version: 2.0
+This Privacy Policy represents our commitment to protecting your privacy and
+maintaining transparency about our data practices. We encourage you to review this
+policy regularly and contact us with any questions or concerns.

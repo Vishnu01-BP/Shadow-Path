@@ -1,0 +1,471 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(20, 14.3%, 4.1%);
+  --muted: hsl(60, 4.8%, 95.9%);
+  --muted-foreground: hsl(25, 5.3%, 44.7%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(20, 14.3%, 4.1%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(20, 14.3%, 4.1%);
+  --border: hsl(20, 5.9%, 90%);
+  --input: hsl(20, 5.9%, 90%);
+  --primary: hsl(269, 65%, 58%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(60, 4.8%, 95.9%);
+  --secondary-foreground: hsl(24, 9.8%, 10%);
+  --accent: hsl(60, 4.8%, 95.9%);
+  --accent-foreground: hsl(24, 9.8%, 10%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(60, 9.1%, 97.8%);
+  --ring: hsl(269, 65%, 58%);
+  --radius: 0.5rem;
+  
+  /* Custom mystical colors */
+  --mystical-50: hsl(243, 100%, 98%);
+  --mystical-100: hsl(244, 100%, 95%);
+  --mystical-200: hsl(248, 100%, 88%);
+  --mystical-300: hsl(247, 100%, 80%);
+  --mystical-400: hsl(244, 100%, 72%);
+  --mystical-500: hsl(269, 65%, 58%);
+  --mystical-600: hsl(271, 91%, 38%);
+  --mystical-700: hsl(272, 84%, 29%);
+  --mystical-800: hsl(272, 73%, 23%);
+  --mystical-900: hsl(273, 67%, 18%);
+  --mystical-950: hsl(274, 70%, 12%);
+  
+  /* Shadow colors for dark theme */
+  --shadow-50: hsl(240, 10%, 3.9%);
+  --shadow-100: hsl(240, 3.7%, 15.9%);
+  --shadow-200: hsl(240, 5%, 26%);
+  --shadow-300: hsl(240, 5%, 34%);
+  --shadow-400: hsl(240, 5%, 41%);
+  --shadow-500: hsl(240, 4%, 46%);
+  --shadow-600: hsl(240, 5%, 58%);
+  --shadow-700: hsl(240, 4%, 65%);
+  --shadow-800: hsl(240, 5%, 84%);
+  --shadow-900: hsl(240, 6%, 90%);
+}
+
+/* Shimmer effect for skeleton loading */
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    hsl(var(--muted)) 0%,
+    hsl(var(--muted-foreground) / 0.1) 20%,
+    hsl(var(--muted-foreground) / 0.15) 60%,
+    hsl(var(--muted)) 100%
+  );
+  background-size: 200px 100%;
+  animation: shimmer 2s infinite;
+}
+
+.dark .shimmer {
+  background: linear-gradient(
+    90deg,
+    hsl(var(--muted)) 0%,
+    hsl(var(--muted-foreground) / 0.2) 20%,
+    hsl(var(--muted-foreground) / 0.25) 60%,
+    hsl(var(--muted)) 100%
+  );
+}
+
+/* Hide scrollbars for distraction-free mode */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.dark {
+  --background: hsl(240, 10%, 4%);
+  --foreground: hsl(0, 0%, 95%);
+  --muted: hsl(240, 4%, 16%);
+  --muted-foreground: hsl(240, 5%, 65%);
+  --popover: hsl(240, 10%, 6%);
+  --popover-foreground: hsl(0, 0%, 95%);
+  --card: hsl(240, 4%, 8%);
+  --card-foreground: hsl(0, 0%, 95%);
+  --border: hsl(240, 4%, 18%);
+  --input: hsl(240, 4%, 16%);
+  --primary: hsl(269, 65%, 60%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(240, 4%, 16%);
+  --secondary-foreground: hsl(0, 0%, 95%);
+  --accent: hsl(240, 4%, 16%);
+  --accent-foreground: hsl(0, 0%, 95%);
+  --destructive: hsl(0, 63%, 45%);
+  --destructive-foreground: hsl(0, 0%, 95%);
+  --ring: hsl(269, 65%, 60%);
+  
+  /* Dark mode mystical colors */
+  --mystical-50: hsl(274, 70%, 12%);
+  --mystical-100: hsl(273, 67%, 18%);
+  --mystical-200: hsl(272, 73%, 23%);
+  --mystical-300: hsl(272, 84%, 75%);
+  --mystical-400: hsl(271, 91%, 80%);
+  --mystical-500: hsl(269, 65%, 85%);
+  --mystical-600: hsl(244, 100%, 72%);
+  --mystical-700: hsl(247, 100%, 80%);
+  --mystical-800: hsl(248, 100%, 88%);
+  --mystical-900: hsl(244, 100%, 95%);
+  --mystical-950: hsl(243, 100%, 98%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .gradient-text {
+    @apply bg-gradient-to-r from-mystical-600 to-amber-600 bg-clip-text text-transparent;
+  }
+
+  .dark .gradient-text {
+    @apply bg-gradient-to-r from-mystical-400 to-amber-400 bg-clip-text text-transparent;
+  }
+
+  .mystical-glow {
+    box-shadow: 0 0 30px hsl(269, 65%, 58%, 0.3);
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:transform hover:-translate-y-2 hover:shadow-lg;
+  }
+
+  .dark .card-hover:hover {
+    box-shadow: 0 20px 40px hsl(269, 65%, 58%, 0.2);
+  }
+
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .animate-pulse-soft {
+    animation: pulse-soft 2s ease-in-out infinite;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.8s ease-out;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 0.8; }
+  50% { opacity: 1; }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-muted;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-mystical-400 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-mystical-500;
+}
+
+/* Signup Landing Page Styles */
+.signup-form-container .cl-rootBox {
+  width: 100%;
+}
+
+.signup-form-container .cl-card {
+  box-shadow: none !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.signup-form-container .cl-headerTitle,
+.signup-form-container .cl-headerSubtitle {
+  display: none !important;
+}
+
+.signup-form-container .cl-formButtonPrimary {
+  width: 100% !important;
+  background: linear-gradient(to right, theme('colors.mystical.500'), theme('colors.amber.500')) !important;
+  border: none !important;
+  padding: 12px 24px !important;
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  box-shadow: 0 4px 14px 0 rgba(165, 85, 247, 0.39) !important;
+  transition: all 0.2s ease !important;
+}
+
+.signup-form-container .cl-formButtonPrimary:hover {
+  background: linear-gradient(to right, theme('colors.mystical.600'), theme('colors.amber.600')) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 6px 20px 0 rgba(165, 85, 247, 0.5) !important;
+}
+
+.signup-form-container .cl-formFieldInput {
+  border-radius: 12px !important;
+  padding: 12px 16px !important;
+  border: 1px solid theme('colors.slate.200') !important;
+  font-size: 14px !important;
+  transition: all 0.2s ease !important;
+}
+
+.signup-form-container .cl-formFieldInput:focus {
+  border-color: theme('colors.mystical.500') !important;
+  box-shadow: 0 0 0 3px rgba(165, 85, 247, 0.1) !important;
+  outline: none !important;
+}
+
+.dark .signup-form-container .cl-formFieldInput {
+  background-color: theme('colors.slate.700') !important;
+  border-color: theme('colors.slate.600') !important;
+  color: theme('colors.white') !important;
+}
+
+.dark .signup-form-container .cl-formFieldInput:focus {
+  border-color: theme('colors.mystical.400') !important;
+  box-shadow: 0 0 0 3px rgba(165, 85, 247, 0.2) !important;
+}
+
+.signup-form-container .cl-formFieldLabel {
+  color: theme('colors.slate.700') !important;
+  font-weight: 500 !important;
+  margin-bottom: 6px !important;
+}
+
+.dark .signup-form-container .cl-formFieldLabel {
+  color: theme('colors.slate.300') !important;
+}
+
+.signup-form-container .cl-socialButtonsBlockButton {
+  border-radius: 12px !important;
+  padding: 12px 16px !important;
+  background-color: theme('colors.slate.100') !important;
+  border: 1px solid theme('colors.slate.200') !important;
+  color: theme('colors.slate.700') !important;
+  font-weight: 500 !important;
+  transition: all 0.2s ease !important;
+}
+
+.signup-form-container .cl-socialButtonsBlockButton:hover {
+  background-color: theme('colors.slate.200') !important;
+  transform: translateY(-1px) !important;
+}
+
+.dark .signup-form-container .cl-socialButtonsBlockButton {
+  background-color: theme('colors.slate.700') !important;
+  border-color: theme('colors.slate.600') !important;
+  color: theme('colors.slate.300') !important;
+}
+
+.dark .signup-form-container .cl-socialButtonsBlockButton:hover {
+  background-color: theme('colors.slate.600') !important;
+}
+
+/* Expanded Signup Form Styles for Landing Page */
+.signup-form-container-expanded .cl-rootBox {
+  width: 100% !important;
+  max-width: 480px !important;
+}
+
+.signup-form-container-expanded .cl-card {
+  background: white !important;
+  border: 1px solid theme('colors.slate.200') !important;
+  border-radius: 20px !important;
+  padding: 2rem !important;
+  width: 100% !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06) !important;
+}
+
+.dark .signup-form-container-expanded .cl-card {
+  background: theme('colors.slate.800') !important;
+  border-color: theme('colors.slate.700') !important;
+}
+
+.signup-form-container-expanded .cl-headerTitle,
+.signup-form-container-expanded .cl-headerSubtitle {
+  display: block !important;
+}
+
+.signup-form-container-expanded .cl-form {
+  gap: 1.25rem !important;
+}
+
+.signup-form-container-expanded .cl-formField {
+  gap: 0.375rem !important;
+}
+
+.signup-form-container-expanded .cl-formButtonPrimary {
+  width: 100% !important;
+  background: linear-gradient(to right, #8b5cf6, #a855f7) !important;
+  border: none !important;
+  padding: 12px 24px !important;
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  font-size: 16px !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  color: white !important;
+  transition: all 0.2s ease !important;
+  margin-top: 0.75rem !important;
+  height: 42px !important;
+}
+
+.signup-form-container-expanded .cl-formButtonPrimary:hover {
+  background: linear-gradient(to right, #7c3aed, #9333ea) !important;
+  transform: translateY(-1px) !important;
+}
+
+.signup-form-container-expanded .cl-formFieldInput {
+  width: 100% !important;
+  border-radius: 12px !important;
+  padding: 12px 16px !important;
+  border: 1px solid theme('colors.slate.300') !important;
+  font-size: 14px !important;
+  background-color: theme('colors.white') !important;
+  color: theme('colors.slate.900') !important;
+  transition: all 0.2s ease !important;
+  height: 44px !important;
+}
+
+.signup-form-container-expanded .cl-formFieldInput:focus {
+  border-color: #8b5cf6 !important;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1) !important;
+  outline: none !important;
+}
+
+.dark .signup-form-container-expanded .cl-formFieldInput {
+  background-color: theme('colors.slate.700') !important;
+  border-color: theme('colors.slate.600') !important;
+  color: theme('colors.white') !important;
+}
+
+.dark .signup-form-container-expanded .cl-formFieldInput:focus {
+  border-color: #a855f7 !important;
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.2) !important;
+}
+
+.signup-form-container-expanded .cl-formFieldLabel {
+  color: theme('colors.slate.700') !important;
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  margin-bottom: 4px !important;
+}
+
+.dark .signup-form-container-expanded .cl-formFieldLabel {
+  color: theme('colors.slate.300') !important;
+}
+
+.signup-form-container-expanded .cl-socialButtonsBlockButton {
+  width: 100% !important;
+  border-radius: 12px !important;
+  padding: 12px 16px !important;
+  background-color: theme('colors.white') !important;
+  border: 1px solid theme('colors.slate.300') !important;
+  color: theme('colors.slate.700') !important;
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  transition: all 0.2s ease !important;
+  margin-bottom: 1rem !important;
+  height: 44px !important;
+}
+
+.signup-form-container-expanded .cl-socialButtonsBlockButton:hover {
+  background-color: theme('colors.slate.50') !important;
+  border-color: theme('colors.slate.400') !important;
+}
+
+.dark .signup-form-container-expanded .cl-socialButtonsBlockButton {
+  background-color: theme('colors.slate.700') !important;
+  border-color: theme('colors.slate.600') !important;
+  color: theme('colors.slate.300') !important;
+}
+
+.dark .signup-form-container-expanded .cl-socialButtonsBlockButton:hover {
+  background-color: theme('colors.slate.600') !important;
+  border-color: theme('colors.slate.500') !important;
+}
+
+.signup-form-container-expanded .cl-dividerRow {
+  margin: 0.25rem 0 !important;
+}
+
+.signup-form-container-expanded .cl-dividerText {
+  color: theme('colors.slate.500') !important;
+  font-size: 14px !important;
+}
+
+.signup-form-container-expanded .cl-footerActionLink {
+  color: theme('colors.mystical.600') !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+}
+
+.signup-form-container-expanded .cl-footerActionLink:hover {
+  color: theme('colors.mystical.700') !important;
+  text-decoration: underline !important;
+}
+
+.dark .signup-form-container-expanded .cl-footerActionLink {
+  color: theme('colors.mystical.400') !important;
+}
+
+.dark .signup-form-container-expanded .cl-footerActionLink:hover {
+  color: theme('colors.mystical.300') !important;
+}

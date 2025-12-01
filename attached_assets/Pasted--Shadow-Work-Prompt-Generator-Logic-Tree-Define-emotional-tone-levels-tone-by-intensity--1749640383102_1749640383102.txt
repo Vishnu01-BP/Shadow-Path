@@ -1,0 +1,61 @@
+# Shadow Work Prompt Generator Logic Tree
+
+# Define emotional tone levels
+tone_by_intensity = {
+    "1-3": "Soft – Gentle, exploratory, curious tone. Avoid pressure.",
+    "4-6": "Honest – Insightful, pattern-aware, grounded in reality.",
+    "7-10": "Brutal – Direct, confronting, cuts through emotional fog."
+}
+
+# Master emotion-prompt tree
+shadow_prompts = {
+    "Fear": {
+        "1-3": {
+            "prompt": "What are you slightly anxious about right now? Is it more about what might happen, or what might not?",
+            "subquestions": [
+                "Is this fear familiar — when else have you felt it before?",
+                "What would you do if this fear didn’t exist today?"
+            ]
+        },
+        "4-6": {
+            "prompt": "What are you afraid might happen if you let go of control in this situation?",
+            "subquestions": [
+                "Does staying in control help you feel safe — and what would letting go cost you?",
+                "What part of you feels vulnerable in this moment?"
+            ]
+        },
+        "7-10": {
+            "prompt": "What truth are you avoiding because it might unravel everything you’ve built your safety around?",
+            "subquestions": [
+                "What’s the worst-case scenario you’re subconsciously preparing for?",
+                "If fear was no longer in charge, what decision would you make today?"
+            ]
+        }
+    },
+    
+    "Anger": {
+        "1-3": {
+            "prompt": "Is there a mild irritation you're brushing off? What might it be trying to protect you from?",
+            "subquestions": [
+                "When was the last time you felt this kind of frustration?",
+                "Are you angry at the person… or what they represent to you?"
+            ]
+        },
+        "4-6": {
+            "prompt": "What boundary feels crossed right now — and have you expressed it or swallowed it?",
+            "subquestions": [
+                "Are you holding back something you need to say?",
+                "What would ‘clean anger’ sound like right now?"
+            ]
+        },
+        "7-10": {
+            "prompt": "What’s beneath this rage — betrayal, humiliation, or something even older?",
+            "subquestions": [
+                "What part of you feels violated or dismissed?",
+                "What would it take to let this anger move through you instead of gripping it tighter?"
+            ]
+        }
+    }
+    
+    # Add other emotions here: Sadness, Shame, Guilt, Joy, Envy, Anxiety, Resentment, Loneliness
+}

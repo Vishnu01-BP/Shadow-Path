@@ -1,0 +1,23 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+
+# Environment files (contain secrets)
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode
+.idea
+
+# Local config
+.config/
+.local/
+
+# Documentation with secrets
+deploy.md
+ShadowPath - Shadow Work Therapy Pl.txt

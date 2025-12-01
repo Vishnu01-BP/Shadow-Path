@@ -1,0 +1,49 @@
+Here's a prompt for your superagent:
+
+---
+
+**TASK: Simplify Shadow Journaling Prompts & Improve User Experience**
+
+**CURRENT ISSUE:**
+Our shadow journaling prompts are currently too overwhelming and academically dense. Users see massive walls of therapeutic text that feel intimidating and clinical. This creates friction and reduces engagement with the actual journaling process.
+
+**WHAT YOU NEED TO DO:**
+
+1. **Simplify the main prompt** - Take complex shadow work prompts and break them into 2-4 simple, conversational questions that get to the core psychological insight without jargon.
+
+2. **Embed questions directly in journal entries** - Instead of showing prompts separately, place the simplified questions directly inside the journal writing area so users can reference them while writing freely.
+
+**FORMAT FOR JOURNAL ENTRIES:**
+```
+[Trigger context at top]
+
+Reflect on these as you write:
+• [Simple question 1]
+• [Simple question 2] 
+• [Simple question 3]
+
+[Free writing space below]
+```
+
+**GUIDELINES:**
+- Use everyday language, not therapy speak
+- Focus on feelings and concrete experiences
+- Make questions specific enough to spark insight but open enough for free flow
+- Keep it to 3-4 questions max
+- Questions should dig into shadow aspects: shame, hidden motivations, fears, projections
+
+**EXAMPLE INPUT:** "Reflect on the feelings that surfaced after posting your gym picture multiple times—what parts of yourself feel vulnerable in being seen, and how might these relate to past experiences of judgment or criticism? Explore the voice of your inner critic..."
+
+**EXAMPLE OUTPUT:**
+```
+What triggered this emotion: "I posted my gym pic 3 times in a row"
+
+Reflect on these as you write:
+• What feeling comes up when you post gym pics repeatedly?
+• What are you hoping people will think when they see them?
+• What would it mean about you if nobody responded?
+
+[Your reflection:]
+```
+
+Transform overly complex prompts into this clean, embedded format that encourages authentic free-flow writing while providing psychological structure.

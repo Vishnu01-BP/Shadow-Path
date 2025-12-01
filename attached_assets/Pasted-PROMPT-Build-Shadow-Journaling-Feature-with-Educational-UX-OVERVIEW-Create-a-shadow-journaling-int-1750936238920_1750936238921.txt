@@ -1,0 +1,105 @@
+PROMPT: Build Shadow Journaling Feature with Educational UX
+OVERVIEW:
+Create a shadow journaling interface that educates users about psychological patterns before guiding them through reflective questions. The key principle is "educate first, then reflect" to help users understand the psychology behind their behaviors.
+CORE COMPONENTS TO BUILD:
+1. HEADER SECTION
+
+App branding (ShadowPath logo/name)
+Back navigation button
+Save button with loading states
+Current date/time display
+
+2. TRIGGER CONTEXT CARD
+
+Display what triggered the emotion/behavior
+Use italicized quote format
+Subtle background to separate from main content
+
+3. EDUCATIONAL SECTION (COLLAPSIBLE)
+
+Title: "Understanding Your Pattern" with lightbulb icon
+Expand/collapse functionality with chevron icons
+Content structure:
+
+Opening paragraph: Normalize the behavior, remove judgment
+"What's happening:" Explain the psychology (validation seeking, hidden needs)
+"Why this matters:" Connect to personal growth and self-awareness
+
+
+Styling: Gradient background, purple/blue theme, easy to read typography
+
+4. EMBEDDED QUESTIONS SECTION
+
+Title: "Reflect on these as you write:"
+Question format:
+
+Numbered list (1, 2, 3)
+Main question in bold
+Helper text below each question in smaller, muted text
+Purple accent colors for numbers/highlights
+
+
+Sample questions for social media posting pattern:
+
+"What feeling comes up when you post gym pics repeatedly?"
+Helper: "Notice any anxiety, excitement, emptiness, or need for connection"
+"What are you hoping people will think when they see them?"
+Helper: "Be honest about the story you want others to believe about you"
+"What would it mean about you if nobody responded?"
+Helper: "What fears or beliefs about yourself would surface?"
+
+
+
+5. WRITING AREA
+
+Large, distraction-free textarea
+Placeholder text encouraging free-form writing
+No rigid structure - questions are guides, not requirements
+Word count display
+Helpful tip (e.g., "Write like you're talking to a trusted friend")
+
+TECHNICAL REQUIREMENTS:
+Frontend Framework: React with hooks (useState for text, collapse states)
+Styling:
+
+Dark theme (gray-900 background)
+Purple/pink accent colors
+Tailwind CSS or similar utility framework
+Responsive design for mobile-first
+
+Key Interactions:
+
+Collapsible education section with smooth transitions
+Auto-save functionality (show saving states)
+Real-time word count
+Optional voice note and reminder features
+
+UX PRINCIPLES:
+
+Progressive disclosure: Education → Questions → Writing
+Non-judgmental tone: Normalize behaviors, encourage curiosity
+Flexible engagement: Users can collapse sections, skip questions
+Visual hierarchy: Clear separation between education, prompts, and writing space
+
+CONTENT STRATEGY:
+
+Keep educational content concise (3-4 sentences per section)
+Use conversational language, avoid clinical jargon
+Questions should be specific enough to spark insight but open enough for free flow
+Helper text should guide without restricting
+
+ADDITIONAL FEATURES:
+
+Date/time stamping for entries
+Word count tracking for engagement
+Optional features: voice notes, reminders, sharing
+Clean save/auto-save functionality
+
+SUCCESS METRICS TO CONSIDER:
+
+Time spent in educational section
+Engagement with helper text
+Average word count per entry
+Completion rates for reflection questions
+
+Build this as a cohesive, empathetic tool that makes shadow work accessible and non-intimidating while maintaining psychological depth and effectiveness.
